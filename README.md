@@ -1,24 +1,24 @@
 # Reflection – AI Number Program Lab
 
 ##  Student Name:
-(Enter your name here)
+Jacob Floore
 
 ##  GitHub Repository Link:
-(Insert your repository URL here)
+https://github.com/Jacob-Floore/cmsc115_unit8_lab2
 
 ## Iteration 1
 
 What the AI code does:
--
+-It did nothing. It asked for more information as it couldn't precisely discern the intent of the code.
 
 Tests passed/failed:
--
+- All tests failed
 
 What surprised you:
--
+- Nothing. Nothing was actually inputted so naturally nothing would run
 
 Commit message:
--
+-Iteration 1: AI-generated implementation
 
 ---
 
